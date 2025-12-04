@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather app</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>मौसम app</h1>
+    <form id="searchForm">
+      <input id="cityInput" type="text" placeholder="Enter city" required autocomplete="off" />
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2 id="location"></h2>
+      <div id="weatherBox">
+        <img id="icon" alt="weather icon" />
+        <div>
+          <p id="desc" class="desc"></p>
+          <p><strong>Temp:</strong> <span id="temp"></span> °C</p>
+          <p><strong>Feels like:</strong> <span id="feels"></span> °C</p>
+          <p><strong>Humidity:</strong> <span id="hum"></span>%</p>
+          <p><strong>Wind:</strong> <span id="wind"></span> m/s</p>
+        </div>
+      </div>
+      <p id="error" class="error"></p>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

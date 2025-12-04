@@ -1,0 +1,39 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#fff;
+  --accent:#3b82f6;
+  --muted:#666;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, Arial, sans-serif;
+  background: url(calming-evening-nature-scenery-free-image.webp);
+  background-size: cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  color:#111;
+}
+
+.container{
+  width:100%;
+  max-width:540px;
+  background:var(--card);
+  padding:28px;
+  border-radius:12px;
+  box-shadow:0 6px 24px rgba(17,24,39,0.06);
+}
+
+h1{margin:0 0 16px}
+form{display:flex; gap:8px; margin-bottom:18px}
+input[type="text"]{flex:1; padding:10px 12px; border-radius:8px; border:1px solid #ddd}
+button{padding:10px 14px; border-radius:8px; border:none; background:var(--accent); color:white; cursor:pointer}
+
+#weatherBox{display:flex; gap:14px; align-items:center}
+#icon{width:80px; height:80px}
+.desc{text-transform:capitalize; margin:0 0 6px}
+.hidden{display:none}
+.error{color:#b91c1c; margin-top:8px}
